@@ -1,0 +1,29 @@
+{
+  "name": "barangay-management-system-backend",
+  "version": "1.0.0",
+  "description": "Backend for Barangay Management System using Node.js and Express.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^8.20.0",
+    "morgan": "^1.10.1",
+    "mysql2": "^2.2.5",
+    "pdfkit": "^0.12.1",
+    "sequelize": "^6.6.5"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
